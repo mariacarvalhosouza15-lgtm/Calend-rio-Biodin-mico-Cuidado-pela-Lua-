@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Sustentável & Calendário Lunar</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <i class="fa-solid fa-leaf"></i> <span>AgroForte</span>
+        </div>
+        <nav>
+            <a href="#sobre">Equilíbrio</a>
+            <a href="#calendario">Calendário Lunar</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Produtividade com Consciência</h1>
+            <p>O equilíbrio perfeito entre a força da produção agrícola e a preservação do nosso ecossistema.</p>
+            <a href="#calendario" class="btn">Ver Calendário Lunar</a>
+        </div>
+    </section>
+
+    <section id="sobre" class="sobre container">
+        <h2>Agro Forte é Agro Sustentável</h2>
+        <p class="subtitle">Produzir mais, agredindo menos. Conheça os pilares do manejo inteligente.</p>
+        
+        <div class="cards-grid">
+            <div class="card">
+                <i class="fa-solid fa-seedling"></i>
+                <h3>Manejo Orgânico</h3>
+                <p>Uso de bioinsumos e rotação de culturas para manter o solo vivo e fértil por gerações.</p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-droplet"></i>
+                <h3>Uso da Água</h3>
+                <p>Sistemas de irrigação gota a gota e captação de chuva evitam o desperdício do nosso bem mais precioso.</p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-moon"></i>
+                <h3>Tradição & Ciência</h3>
+                <p>Unimos a tecnologia moderna à sabedoria ancestral do plantio guiado pelas fases da lua.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="calendario" class="calendario-section">
+        <div class="container">
+            <h2>Calendário Agrícola Lunar</h2>
+            <p class="subtitle">Selecione uma fase da lua para descobrir qual o melhor manejo para a sua lavoura hoje.</p>
+            
+            <div class="lunar-selector">
+                <button class="lua-btn active" data-fase="nova">
+                    <span class="lua-icon">🌑</span> Nova
+                </button>
+                <button class="lua-btn" data-fase="crescente">
+                    <span class="lua-icon">🌒</span> Crescente
+                </button>
+                <button class="lua-btn" data-fase="cheia">
+                    <span class="lua-icon">🌕</span> Cheia
+                </button>
+                <button class="lua-btn" data-fase="minguante">
+                    <span class="lua-icon">🌘</span> Minguante
+                </button>
+            </div>
+
+            <div class="info-painel" id="info-painel">
+                <h3 id="fase-titulo">Lua Nova</h3>
+                <div class="status-badge" id="fase-status">Força nas Raízes</div>
+                <p id="fase-descricao">A seiva desce para as raízes. Período ideal para plantar o que cresce abaixo do solo e realizar podas de limpeza.</p>
+                
+                <div class="dicas-fase">
+                    <h4><i class="fa-solid fa-check-to-slot"></i> O que fazer:</h4>
+                    <ul id="fase-fazer">
+                        <li>Plantar cenoura, batata, rabanete e mandioca.</li>
+                        <li>Eliminar plantas daninhas (o crescimento delas é mais lento).</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 AgroForte Sustentável. Cultivando o futuro em harmonia com a Terra.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
